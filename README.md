@@ -1,27 +1,29 @@
-## Mohammad Suleiman
+<p align="center">
+  <img src="floorplan-banner.svg" alt="Mohammad Suleiman: a chip floorplan where each block is one of my projects" width="100%">
+</p>
 
-Electrical engineer, B.Sc. Technion 2026 (VLSI & Chips track).
-I design analog and mixed-signal circuits in Cadence Virtuoso, from schematic to layout and post-layout simulation, and I write SVA properties for formal verification in JasperGold.
+I'm an electrical engineer, B.Sc. Technion 2026, on the VLSI & Chips track. I design analog and mixed-signal circuits in Cadence Virtuoso, from schematic to layout and post-layout simulation, and I write SVA properties for formal verification in JasperGold.
 
-Looking for a junior role in Israel: **physical design, design verification, DFT, analog/mixed-signal IC design, or hardware validation and test.**
+**Looking for a junior role in Israel:** physical design, design verification, DFT, analog/mixed-signal IC design, or hardware validation and test.
+
+[Website](https://mosuleima.github.io) | [LinkedIn](https://www.linkedin.com/in/mohammad-suleiman-128014279/) | admohammadsul@gmail.com
 
 ### Projects
 
-| Project | What I did |
-|---|---|
-| [180nm CMOS charge-pump voltage doubler](https://github.com/mosuleima/cmos-charge-pump-voltage-doubler) | Schematic to full-custom layout, DRC/LVS, PEX and post-layout simulation in Cadence Virtuoso. Led the schematic design and simulations. |
-| [Analog IC design labs](https://github.com/mosuleima/analog-ic-design-labs) | 7 analog blocks sized with gm/ID: current mirrors, OTAs, CMFB, bandgap. Course grade 94. |
-| [High step-up DC-DC converter, 5 V to 50 V](https://github.com/mosuleima/high-step-up-dcdc-converter) | Multi-stage boost converter with GaN switches, gate driver and snubbers. LTspice and OrCAD. Technion PEARL project with SolarEdge mentors. |
-| RTL formal verification | SVA assumptions, assertions and covers in Cadence JasperGold. Used counterexample traces to find corner-case RTL bugs. Course work, code not public. |
+| Project | What I did | Result |
+|---|---|---|
+| [180nm CMOS charge-pump voltage doubler](https://github.com/mosuleima/cmos-charge-pump-voltage-doubler) | Technion VLSI Lab, two-person team. I led the schematic design and simulations: clock generator, level shifter, N-well selector, output control. | LVS clean, 0 DRC violations. 2.07 V out from 1.2 V post-layout. Efficiency followed from 94.7 % with ideal switches to 73 % after extraction |
+| [Analog IC design labs](https://github.com/mosuleima/analog-ic-design-labs) | Seven blocks sized with gm/ID: current mirrors, 5T and folded-cascode OTAs with CMFB, Miller amplifier, bandgap. | Folded-cascode OTA: about 70 dB gain against a 55 dB spec, about 80 dB CMRR. Course grade 94 |
+| [High step-up DC-DC converter, 5 V to 50 V](https://github.com/mosuleima/high-step-up-dcdc-converter) | Technion PEARL project with SolarEdge engineers as mentors. CCM analysis, inductor sizing, LTspice models, GaN switches, gate driver, RC snubbers. | 85 % simulated efficiency. Ended at the OrCAD schematic, BOM and PCB footprints |
+| RTL formal verification | SVA assumptions, assertions and cover properties in Cadence JasperGold. | Found corner-case RTL bugs from counterexample traces. Course work, code not public |
 
-### Skills
+### Tools
 
-- **EDA and simulation:** Cadence Virtuoso (schematic, layout, DRC/LVS, PEX), Cadence JasperGold, LTspice, OrCAD Capture
-- **HDL and verification:** Verilog, SystemVerilog, SVA, formal verification
-- **Programming and OS:** Python, Tcl, Bash, MATLAB, C, Assembly, Linux (Ubuntu)
+- **EDA:** Cadence Virtuoso (schematic, layout, DRC/LVS, PEX), Spectre, Cadence JasperGold, LTspice, OrCAD Capture
+- **HDL:** Verilog, SystemVerilog, SystemVerilog Assertions
+- **Code:** Python, Tcl, Bash, MATLAB, C, Assembly, Linux
 - **Lab:** oscilloscopes, signal generators, power supplies, multimeters
-- **Languages:** Arabic (native), Hebrew, English
 
-### Contact
+### Now
 
-[Website](https://mosuleima.github.io) · [LinkedIn](https://www.linkedin.com/in/mohammad-suleiman-128014279/) · admohammadsul@gmail.com · Mashhad, Israel
+Teaching robotics and programming at Ytek Technologies (LEGO SPIKE Prime, micro:bit, Scratch) while I look for my first hardware role.
